@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Flores e Chás - Saúde e Bem-estar</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.11.3/font/bootstrap-icons.min.css" />
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+    <header class="p-5">
+        <nav class="container d-flex justify-content-between align-items-center">
+            <!-- Logo removido conforme solicitado -->
+            <h1 class="h3 fw-bold">Flores & Chás</h1>
+            <ul class="nav mt-5">
+                <li class="nav-item"><a class="nav-link" href="#inicio">Início</a></li>
+                <li class="nav-item"><a class="nav-link" href="#importancia">Importância</a></li>
+                <li class="nav-item"><a class="nav-link" href="#contato">Contato</a></li>
+            </ul>
+            <div id="acessibilidade" class="menu-acessibilidade">
+                <button id="botao-acessibilidade" class="btn btn-primary fw-bold rotacao-botao" aria-expanded="false">Acessibilidade</button>
+                <div id="opcoes-acessibilidade" class="opcoes-acessibilidade apresenta-lista" style="display:none;">
+                    <button id="aumentar-fonte" class="btn btn-primary fw-bold" aria-label="Aumentar o tamanho da fonte">A+</button>
+                    <button id="diminuir-fonte" class="btn btn-primary fw-bold" aria-label="Diminuir o tamanho da fonte">A-</button>
+                    <button id="alterna-contraste" class="btn btn-primary fw-bold" aria-label="Alternar o contraste de cores">
+                        <i class="bi bi-shadows"></i>
+                    </button>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container my-5">
+        <section id="inicio" class="my-5" tabindex="0" aria-label="Seção de boas-vindas">
+            <h2 class="display-4 fw-bold mb-3">Bem-vindo ao mundo das Flores e Chás</h2>
+            <p class="lead">
+                Descubra como as flores e os chás naturais podem melhorar sua saúde e promover o bem-estar físico e mental.
+            </p>
+            <a href="#importancia" class="btn btn-primary btn-lg mt-3">Saiba mais</a>
+        </section>
+
+        <section id="importancia" class="my-5" tabindex="0" aria-label="Seção sobre a importância das flores e chás para a saúde">
+            <h2 class="mb-4">A importância das flores e chás para a saúde e bem-estar</h2>
+            <article class="mb-4">
+                <h3>Flores e seus benefícios</h3>
+                <p>
+                    Muitas flores possuem propriedades medicinais que auxiliam no tratamento de diversas condições de saúde. Por exemplo, a camomila é conhecida por suas propriedades calmantes e anti-inflamatórias, enquanto a lavanda ajuda a reduzir o estresse e a ansiedade.
+                </p>
+            </article>
+            <article class="mb-4">
+                <h3>Chás naturais e seus efeitos positivos</h3>
+                <p>
+                    Os chás feitos a partir de ervas e flores são aliados poderosos para o equilíbrio do corpo e da mente. O chá verde, por exemplo, é rico em antioxidantes que ajudam a combater os radicais livres, enquanto o chá de hortelã auxilia na digestão e alivia dores de cabeça.
+                </p>
+            </article>
+            <article>
+                <h3>Bem-estar e qualidade de vida</h3>
+                <p>
+                    Incorporar flores e chás na rotina diária pode promover relaxamento, melhorar o sono, fortalecer o sistema imunológico e contribuir para uma vida mais saudável e equilibrada.
+                </p>
+            </article>
+        </section>
+
+        <section id="contato" tabindex="0" aria-label="Seção de contato">
+            <div class="container p-5 d-flex justify-content-center">
+                <div class="col-md-8 col-lg-10 rounded-5 formulario">
+                    <h2 class="mb-3">Entre em contato</h2>
+                    <form>
+                        <div class="form-group mb-3">
+                            <label for="nome">Nome</label>
+                            <input type="text" id="nome" name="nome" class="form-control rounded-3 mt-1" placeholder="Digite seu nome completo" />
+                        </div>
+                        <div class="form-group mb-3">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" class="form-control rounded-3 mt-1" placeholder="Digite seu email" />
+                        </div>
+                        <div class="form-group mb-3">
+                            <label for="mensagem">Mensagem</label>
+                            <textarea id="mensagem" name="mensagem" class="form-control rounded-4 mt-2" rows="4" placeholder="Escreva sua mensagem"></textarea>
+                        </div>
+                        <div class="d-grid gap-2">
+                            <button type="submit" class="btn btn-primary btn-lg rounded-pill">Enviar mensagem</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="text-center p-3 fst-italic">
+        <p>Acesse nossas redes:</p>
+        <i class="bi bi-whatsapp" aria-label="WhatsApp"></i>
+        <p class="mt-3">Desenvolvido por Lara Victoria.</p>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/scrollReveal.js/4.0.9/scrollreveal.js"></script>
+    <script src="script.js"></script>
+
+    <script>
+        // Script para o botão de acessibilidade
+        const botaoAcessibilidade = document.getElementById('botao-acessibilidade');
+        const opcoesAcessibilidade = document.getElementById('opcoes-acessibilidade');
+
+        botaoAcessibilidade.addEventListener('click', () => {
+            const isExpanded = botaoAcessibilidade.getAttribute('aria-expanded') === 'true';
+            botaoAcessibilidade.setAttribute('aria-expanded', !isExpanded);
+            if (opcoesAcessibilidade.style.display === 'none' || opcoesAcessibilidade.style.display === '') {
+                opcoesAcessibilidade.style.display = 'flex';
+                opcoesAcessibilidade.style.gap = '0.5rem';
+            } else {
+                opcoesAcessibilidade.style.display = 'none';
+            }
+        });
+
+        // Aumentar fonte
+        document.getElementById('aumentar-fonte').addEventListener('click', () => {
+            document.body.style.fontSize = (parseFloat(getComputedStyle(document.body).fontSize) + 2) + 'px';
+        });
+
+        // Diminuir fonte
+        document.getElementById('diminuir-fonte').addEventListener('click', () => {
+            const currentSize = parseFloat(getComputedStyle(document.body).fontSize);
+            if (currentSize > 10) {
+                document.body.style.fontSize = (currentSize - 2) + 'px';
+            }
+        });
+
+        // Alternar contraste
+        document.getElementById('alterna-contraste').addEventListener('click', () => {
+            document.body.classList.toggle('contraste-alto');
+        });
+    </script>
+
+    <style>
+        /* Estilo para alto contraste */
+        .contraste-alto {
+            background-color: black !important;
+            color: yellow !important;
+        }
+
+        .contraste-alto a,
+        .contraste-alto a:visited {
+            color: yellow !important;
+        }
+
+        /* Estilo para o menu de acessibilidade */
+        .menu-acessibilidade {
+            position: relative;
+        }
+
+        .opcoes-acessibilidade {
+            position: absolute;
+            top: 100%;
+            right: 0;
+            background: white;
+            border: 1px solid #ccc;
+            padding: 0.5rem;
+            border-radius: 0.25rem;
+            display: none;
+            flex-direction: row;
+            z-index: 1000;
+        }
+    </style>
+</body>
+
+</html>

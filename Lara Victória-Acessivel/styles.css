@@ -1,0 +1,13 @@
+:root {
+    --laranja-claro: #FF862A;
+    --vinho: #800020; /* cor vinho */
+    --alto-contraste-fundo: #000000;
+    --alto-contraste-texto: #ffffff;
+    --alto-contraste-link: #fffffd;
+}
+
+h2 {
+    font-size: 2.5em;
+    font-style: normal;
+    color: var(--vinho);
+}
